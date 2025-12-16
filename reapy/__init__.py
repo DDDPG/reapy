@@ -1,5 +1,7 @@
 import sys
 
+import os
+os.environ["NO_PROXY"] = "localhost, 127.0.0.1"
 
 def is_inside_reaper():
     """
